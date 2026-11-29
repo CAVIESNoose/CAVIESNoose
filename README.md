@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+## Boot.Dev - Certifications
+- [![Boot.dev Build a BookBot in Python certificate](https://api.boot.dev/v1/static/certificate/fbb5e62f-eaa7-411b-8112-aeb690a1cd19)](https://www.boot.dev/certificates/fbb5e62f-eaa7-411b-8112-aeb690a1cd19)
 <!--
 **CAVIESNoose/CAVIESNoose** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
